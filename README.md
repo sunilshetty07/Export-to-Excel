@@ -1,5 +1,9 @@
 # 📘 Export to Excel – SPFx ListView Command Set Extension
 
+## changes required
+- **Add the icon URL in the ExportExcelCommandSet.manifest.json file for the command.
+- **Add the SharePoint site URL in serve.json if you are running the workbench using gulp serve.
+
 This SharePoint Framework (SPFx) ListView Command Set adds an **Export to Excel** button to SharePoint lists/libraries.
 
 When users select items and click the button, the extension exports those items into an Excel (.xlsx) file with properly expanded **Person** and **Lookup** field values.
