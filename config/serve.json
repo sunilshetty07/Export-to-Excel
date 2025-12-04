@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://{tenantname.sharepoint.com}/sites/Teams/Lists/LeaveRequests/AllItems.aspx",
+      "customActions": {
+        "a06d5b83-524b-47b3-a880-8efce782eb9d": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    },
+    "exportExcel": {
+      "pageUrl": "https://{tenantname.sharepoint.com}/sites/Teams/Lists/LeaveRequests/AllItems.aspx",
+      "customActions": {
+        "a06d5b83-524b-47b3-a880-8efce782eb9d": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.19.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "export-to-excel-1",
+    "libraryId": "4d68285f-2c5d-4e4c-9a6d-6e816e24a1b1",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "export-to-excel-1",
+    "solutionShortDescription": "export-to-excel-1 description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ListViewCommandSet"
+  }
+}
